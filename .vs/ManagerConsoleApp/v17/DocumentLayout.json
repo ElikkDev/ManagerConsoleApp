@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|c:\\users\\mursa\\source\\repos\\managerconsoleapp\\managerconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|solutionrelative:managerconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|c:\\users\\mursa\\source\\repos\\managerconsoleapp\\managerconsoleapp\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|solutionrelative:managerconsoleapp\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|c:\\users\\mursa\\source\\repos\\managerconsoleapp\\managerconsoleapp\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|solutionrelative:managerconsoleapp\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|c:\\users\\mursa\\source\\repos\\managerconsoleapp\\managerconsoleapp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4942C5-20BA-49ED-9F43-9873F8A65FAF}|ManagerConsoleApp\\ManagerConsoleApp.csproj|solutionrelative:managerconsoleapp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\Product.cs",
+              "RelativeDocumentMoniker": "ManagerConsoleApp\\Product.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\Product.cs",
+              "RelativeToolTip": "ManagerConsoleApp\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:06:30.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ManagerConsoleApp\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\BaseEntity.cs",
+              "RelativeToolTip": "ManagerConsoleApp\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:05:17.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\Manager.cs",
+              "RelativeDocumentMoniker": "ManagerConsoleApp\\Manager.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\Manager.cs",
+              "RelativeToolTip": "ManagerConsoleApp\\Manager.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwDsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:05:06.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ManagerConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ManagerConsoleApp\\ManagerConsoleApp\\Program.cs",
+              "RelativeToolTip": "ManagerConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwCAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:54:31.703Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
